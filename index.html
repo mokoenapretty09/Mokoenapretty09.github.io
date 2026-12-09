@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sibongile Mokoena | IT Portfolio</title>
+<meta name="description" content="Portfolio of Sibongile Mokoena, final year IT student and aspiring software developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f5f8fa;
+    --line: #dde4ea;
+    --text: #14202b;
+    --muted: #556577;
+    --accent: #0b7a7a;
+    --accent-ink: #ffffff;
+    --head: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 1.25rem; }
+
+  nav { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; gap: 1.4rem; flex-wrap: wrap; align-items: center; }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+  nav a:hover { color: var(--accent); }
+  nav .brand { color: var(--text); font-family: var(--head); font-weight: 700; margin-right: auto; }
+
+  header.hero { padding: 4.5rem 0 3.5rem; }
+  h1 {
+    font-family: var(--head);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 11vw, 5.2rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.25rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 4px solid var(--accent);
+    max-width: 12ch;
+  }
+  .hero p { max-width: 52ch; color: var(--muted); font-size: 1.15rem; margin: 0 0 1.75rem; }
+  .hero p strong { color: var(--text); font-weight: 600; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.8rem 1.4rem;
+    border-radius: 10px;
+    margin-right: 0.6rem;
+    margin-bottom: 0.6rem;
+  }
+  .btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+  .btn:hover { filter: brightness(1.08); }
+
+  section { padding: 3rem 0; border-top: 1px solid var(--line); }
+  h2 { font-family: var(--head); font-size: 1.9rem; letter-spacing: -0.02em; margin: 0 0 1.25rem; }
+  h3 { font-family: var(--head); font-size: 1.25rem; margin: 0 0 0.4rem; }
+
+  .project { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem; }
+  .project-head { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin-bottom: 0.75rem; }
+  .project-head h3 { margin: 0; font-size: 1.5rem; }
+  .status {
+    font-size: 0.85rem; font-weight: 600;
+    color: var(--accent); border: 1px solid var(--accent);
+    padding: 0.1rem 0.7rem; border-radius: 999px;
+  }
+  .split { display: grid; gap: 1rem; margin: 1.25rem 0; }
+  @media (min-width: 640px) { .split { grid-template-columns: 1fr 1fr; } }
+  .split div { border-left: 3px solid var(--accent); padding-left: 1rem; }
+  .split p { margin: 0.25rem 0 0; color: var(--muted); }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 1rem 0 0; list-style: none; }
+  .tags li { background: var(--bg); border: 1px solid var(--line); padding: 0.2rem 0.8rem; border-radius: 8px; font-size: 0.92rem; }
+
+  .skills { display: grid; gap: 1.25rem; }
+  @media (min-width: 640px) { .skills { grid-template-columns: 1fr 1fr; } }
+  .skills p { margin: 0; color: var(--muted); }
+
+  .edu p { margin: 0.2rem 0; color: var(--muted); }
+  .edu strong { color: var(--text); }
+
+  footer { padding: 2.5rem 0 3.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+  footer ul { list-style: none; padding: 0; margin: 0 0 1rem; }
+  footer li { margin-bottom: 0.4rem; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">Sibongile Mokoena</span>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Sibongile Mokoena</h1>
+      <p><strong>Final year IT student</strong> at Central University of Technology, building web and mobile apps that solve everyday problems for real communities.</p>
+      <a class="btn" href="#projects">See my project</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="project">
+        <div class="project-head">
+          <h3>Municipal community app</h3>
+          <span class="status">In progress</span>
+        </div>
+        <p>A website and mobile app that connects a municipality with the people it serves, so notices reach residents and problems reach the right office.</p>
+        <div class="split">
+          <div>
+            <h3>For the municipality</h3>
+            <p>Post events, job opportunities and planned service delivery updates in one place.</p>
+          </div>
+          <div>
+            <h3>For the community</h3>
+            <p>Report issues like sanitation, water or electricity problems that need attention.</p>
+          </div>
+        </div>
+        <ul class="tags" aria-label="Planned tools">
+          <li>Flutter</li>
+          <li>HTML and CSS</li>
+          <li>Figma</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Development</h3><p>Flutter, C#, HTML, CSS</p></div>
+        <div><h3>Design</h3><p>Figma, UML diagrams, graphic design</p></div>
+        <div><h3>Systems</h3><p>Information systems, computer networking</p></div>
+        <div><h3>Ways of working</h3><p>Working with real clients, stakeholder documentation, testing with users</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap edu">
+      <h2>Education</h2>
+      <p><strong>Diploma in Information Technology (NQF 6)</strong></p>
+      <p>Central University of Technology, Welkom campus</p>
+      <p>2023 to 2026, graduating April 2027</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:Mokoenapretty09@gmail.com">Mokoenapretty09@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/sibongile-pretty-mokoena-570026372">linkedin.com/in/sibongile-pretty-mokoena</a></li>
+      <li>GitHub: <a href="https://github.com/Mokoenapretty09">github.com/Mokoenapretty09</a></li>
+    </ul>
+    <p>Based in Welkom, Free State. Open to internships and junior roles.</p>
+  </div>
+</footer>
+
+</body>
+</html>
